@@ -1,0 +1,54 @@
+.usersTitle {
+    margin-bottom: 80px;
+}
+
+.field {
+    width: 220px;
+}
+
+.fields {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.fieldsSelect {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+    position: relative;
+}
+
+.warning {
+    position: absolute;
+    top: -30px;
+    font-size: 14px;
+    font-weight: 300;
+    color: #1b2438;
+}
+
+table {
+    width: 100%;
+    border: 1px solid var(--mutedColor);
+    padding-left: 36px;
+}
+
+.th {
+    font-family: "Karla", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: left;
+    padding-block: 28px;
+}
+
+.fullName,
+.subInfo {
+    font-size: 14px;
+    padding-block: 28px;
+}
+
+.subInfo {
+    color: var(--placeholderColor);
+}

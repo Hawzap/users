@@ -1,0 +1,31 @@
+.usersTitle {
+    margin-bottom: 80px;
+}
+
+.field {
+    max-width: 500px;
+    width: 100%;
+}
+
+.fieldsContainer {
+    margin-top: 60px;
+    margin-bottom: 80px;
+}
+
+.sectionTitle {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 75px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}

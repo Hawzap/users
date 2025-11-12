@@ -1,0 +1,24 @@
+header {
+    display: flex;
+    justify-content: center;
+    padding-block: 20px;
+    gap: 20px;
+    border-bottom: 1px solid var(--mainColor);
+}
+
+.headerLink {
+    display: inline-block;
+    padding: 14px 67px;
+    border: 1px solid var(--mutedColor);
+    font-size: 14px;
+    font-weight: 300;
+    transition: 0.5s;
+}
+
+.headerLink:hover:not(.headerLinkActive) {
+    background-color: rgba(196, 196, 196, 0.4);
+}
+
+.headerLinkActive {
+    background-color: var(--mutedColor);
+}

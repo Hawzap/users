@@ -1,0 +1,134 @@
+:root {
+    --mainColor: #000000;
+    --placeholderColor: #5e626b;
+    --mutedColor: #c4c4c4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+}
+
+a {
+    color: var(--mainColor);
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 60px 80px 80px 80px;
+    border: 1px solid var(--mainColor);
+    margin-top: 80px;
+}
+
+.title {
+    font-family: "Karla", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    letter-spacing: 6px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.label {
+    color: var(--placeholderColor);
+    font-size: 14px;
+    letter-spacing: 0.2px;
+}
+.inputComponent {
+    padding: 0 12px 0 24px;
+}
+
+.label {
+    font-size: 14px;
+    color: var(--placeholderColor);
+    margin-bottom: 4px;
+}
+
+.sectionComponent,
+.multiSection {
+    position: relative;
+}
+
+.sectionComponent::after,
+.multiSection::after {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 32px;
+    height: 32px;
+    top: 50%;
+    right: 12px;
+    translate: 0 -50%;
+    background-image: url("./assets/dropdownArrow.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.sectionComponent select {
+    appearance: none;
+    padding: 0 56px 0 24px;
+}
+
+.inputComponent,
+.sectionComponent select {
+    font-family: inherit;
+    color: var(--placeholderColor);
+    padding-block: 14px;
+    border: 1px solid var(--mutedColor);
+    width: 100%;
+}
+
+.stylizedBtn {
+    border: 1px solid var(--mutedColor);
+    font-weight: 300;
+    font-size: 14px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.stylizedBtn:disabled {
+    color: var(--mutedColor);
+    cursor: initial;
+}
+
+.multiSection {
+    width: 100%;
+    border: 1px solid var(--mutedColor);
+    padding-block: 14px;
+    padding-left: 20px;
+}
+
+.multiSectionTitle {
+    color: var(--placeholderColor);
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.selectedOptions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    border: 1px solid var(--mutedColor);
+    padding: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+.selectedOptionsOpen {
+    opacity: 1;
+    visibility: visible;
+}
+
+.selectedOptions > div:not(:last-child) {
+    margin-bottom: 10px;
+}

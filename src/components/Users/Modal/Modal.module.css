@@ -1,0 +1,60 @@
+.modalContainer {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.activeModalContainer {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    width: 720px;
+    border: 1px solid var(--mainColor);
+    padding: 40px 60px;
+    background-color: #fff;
+    z-index: 4;
+}
+
+.modalContainer:before {
+    content: "";
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background-color: #7d7d7d80;
+}
+
+.modalTitle {
+    margin-bottom: 60px;
+}
+
+.modalFields {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+
+.field {
+    max-width: 280px;
+    width: 100%;
+}
+
+.modalButtons {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
