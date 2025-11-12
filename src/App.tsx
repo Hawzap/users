@@ -2,7 +2,7 @@ import "./App.css";
 import { Header } from "./components/Header";
 import { EditUsers } from "./components/EditUsers";
 import { Users } from "./components/Users";
-import { Route, Routes } from "react-router";
+import { Navigate, Route, Routes } from "react-router";
 import { useEffect, useState } from "react";
 import type { CommonType, UsersType } from "./types";
 import { getCountries, getDepartments, getUsers } from "./api/api";
@@ -64,6 +64,10 @@ const App = () => {
                                     updateUser={updateUser}
                                 />
                             }
+                        />
+                        <Route
+                            path="*"
+                            element={<Navigate to="/editUsers" replace />}
                         />
                     </Routes>
                 ) : (
